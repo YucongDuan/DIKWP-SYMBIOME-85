@@ -1,10 +1,12 @@
 # DIKWP SYMBIOME-85
 
-**Carbon senses. Silicon models. Both adapt. The world decides.**
+Created by Yucong Duan (段玉聪).
+
+Carbon senses. Silicon models. Both adapt. The world decides.
 
 SYMBIOME-85 is an offline-first reference implementation for carbon-silicon co-evolution. It converts a human goal, an AI agent, optional signals, a joint action and observed outcomes into a replayable MESH8.5 worldline.
 
-The system does **not** define fusion as identity merger, brain upload, AI replacement or silent extraction of neural/behavioral data. A cycle only advances to reciprocal co-adaptation when:
+The system does not define fusion as identity merger, brain upload, AI replacement or silent extraction of neural/behavioral data. A cycle only advances to reciprocal co-adaptation when:
 
 - the carbon participant gains a transferable capability;
 - the silicon agent records a traceable adaptation;
